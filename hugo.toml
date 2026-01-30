@@ -1,0 +1,45 @@
+baseURL = 'https://portofolio-saya.vercel.app/' # Nanti diganti setelah deploy
+languageCode = 'id-id'
+title = 'Portofolio Abi'
+theme = 'PaperMod'
+
+# Pengaturan agar HTML yang dihasilkan rapi
+enableRobotsTXT = true
+buildDrafts = false
+buildFuture = false
+buildExpired = false
+
+[params]
+  description = "Portofolio & Catatan Belajar Golang"
+  author = "Nama Kamu"
+  defaultTheme = "auto" # Bisa dark mode otomatis ikut sistem macOS
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true # Fitur bagus buat blog coding
+
+  # Profil di Halaman Depan
+  [params.homeInfoParams]
+    Title = "Halo, saya [Nama Kamu] 👋"
+    Content = "Lulusan Sistem Informasi UI (2024). Saat ini bekerja sebagai Implementor Sistem Sekolah dan sedang mendalami **Golang**."
+
+  # Ikon Sosial Media (Muncul di homepage)
+  [[params.socialIcons]]
+    name = "linkedin"
+    url = "https://linkedin.com/in/username-kamu"
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/username-kamu"
+
+[menu]
+  [[menu.main]]
+    identifier = "posts"
+    name = "Tulisan"
+    url = "/posts/"
+    weight = 10
+  [[menu.main]]
+    identifier = "projects"
+    name = "Proyek"
+    url = "/projects/"
+    weight = 20

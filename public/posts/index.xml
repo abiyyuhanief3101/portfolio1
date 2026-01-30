@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Posts on Portofolio Abi</title>
+    <link>http://localhost:1313/posts/</link>
+    <description>Recent content in Posts on Portofolio Abi</description>
+    <generator>Hugo -- 0.155.0</generator>
+    <language>id-id</language>
+    <lastBuildDate>Tue, 30 Jan 2024 10:00:00 +0700</lastBuildDate>
+    <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mengapa Saya Belajar Golang?</title>
+      <link>http://localhost:1313/posts/belajar-golang-pertama/</link>
+      <pubDate>Tue, 30 Jan 2024 10:00:00 +0700</pubDate>
+      <guid>http://localhost:1313/posts/belajar-golang-pertama/</guid>
+      <description>&lt;p&gt;Sebagai lulusan Sistem Informasi yang biasa berkutat dengan logika bisnis dan basis data, saya memutuskan untuk mempelajari Go (Golang).&lt;/p&gt;
+&lt;h3 id=&#34;kenapa-go&#34;&gt;Kenapa Go?&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Performa Tinggi&lt;/strong&gt;: Mendekati C tapi syntax semudah Python.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Concurrency&lt;/strong&gt;: Goroutines sangat efisien.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Peluang Karir&lt;/strong&gt;: Banyak startup unicorn di Indonesia pakai Go untuk backend.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Ini adalah awal perjalanan saya mendokumentasikan proses belajar.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
