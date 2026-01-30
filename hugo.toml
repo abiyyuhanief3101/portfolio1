@@ -1,4 +1,4 @@
-baseURL = 'https://portofolio-saya.vercel.app/' # Nanti diganti setelah deploy
+baseURL = 'https://portfolio1-abiyu.vercel.app/'  <-- Ganti dengan link Vercel kamu (pastikan ada garis miring "/" di akhir dan pakai https)
 languageCode = 'id-id'
 title = 'Portofolio Abi'
 theme = 'PaperMod'
